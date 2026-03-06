@@ -1,0 +1,74 @@
+{
+  "pets": [
+    {
+      "id": "1",
+      "name": "豆包",
+      "breed": "柴犬",
+      "age": "2岁",
+      "gender": "公",
+      "location": "北京市 朝阳区",
+      "distance": "2.5km",
+      "status": "待领养",
+      "tags": ["已疫苗", "已驱虫", "已绝育"],
+      "story": "豆包是一只非常温顺懂事的金毛。他是在一个雨夜被志愿者发现的，当时他蜷缩在路边。经过一段时间的悉心照料，他已经恢复了健康，性格开朗活泼，非常亲人。他喜欢在草地上奔跑，也喜欢安静地陪在主人身边。他已经学会了基本的坐下和握手指令，是一个非常聪明的大男孩。",
+      "requirements": [
+        { "title": "固定居所", "desc": "在京有固定居所，且全家人同意领养", "icon": "home" },
+        { "title": "稳定收入", "desc": "有稳定的经济收入来源，能够承担宠物的医疗和饮食开支", "icon": "work" },
+        { "title": "封闭阳台", "desc": "必须安装防坠纱窗，保障宠物安全", "icon": "grid_view" }
+      ],
+      "images": [
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuD8R54dDpA8SpiiYs8c9Bi_ee54u1gv-ecYKkXz0J--tkucxZcwpN0UWzREIss92kqboW59F4B-KFcDmXojd2W2ef0E1GkccX-EqnJftFhz4JpTy022PIpQFkWgUmBXizbDdqjZqUdpKXk2QUqM2PUwUQUbeeIPunvoJkJD2XfO80a6xyCInltlEBZ9MszR3JQxTLlBx5EQAEeV5nqNI9qWrNm-HF_faB-9j90s_qVq5AuF38EyYb15kVUoL-1jY42U3Gys7B8n8Hlx",
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuAYpa3LwPgkeiqTdR8HEX78vmFXpA2mZKWcE9G84RtxoqBgNgoAJKxV7V3OBdAWSENspedsvGVPckfAfMVudXTjT6g9pp5XjLqVIEVI18JeMCXJJtctgoRuNjAl5tinDTb0j2rwr6yqT4_6ldhaEFhNkMYljMjaT3-9oeybhijRJsCaqdAi18WjUj6RTIhqlxRDUdcPKwJRlWCWF5u8OOlFU0RQTlmm-dTZe95IrHWwLL8mc3vy5HlrIJ2k52b9JFEvH6EOGq8hHL4U",
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuDBCXMgeDH0vY5PIVlEyBnmmvNPREneIbv88A5UpuYLpa5zt9xfx2i1QVo_4qp0tE5k7Bmkdvc4B7isx2C19FBH0DZI6-Z9zNeh0eCg4metA6CKj2qG2APc1BYrzeHH8FAwEDGwYnhJq7XpkQrpQTQY-iFF4ysXSffbHOCXPt_V0vsO-waabfw3rLdANMsHplk3VBxsU2h2UjGir_ebLnFVXJdr8oYhO5q-VJNGE3EIE67LrfVF7DsA0ybqKtCR8kf5EyNie3hCga3K"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "奶油",
+      "breed": "柯基",
+      "age": "2岁",
+      "gender": "公",
+      "location": "上海市 静安区",
+      "distance": "2.5km",
+      "status": "待领养",
+      "tags": ["已疫苗", "已驱虫"],
+      "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAM3ZNmv-l2RC_ExtSoiIKKlyGcZB7-0rUPebuVEGPZbcFVSGVBgfKr4RE-y8V5TokKXG0JevQ0pBuqiDkKb8oVNhZmT6pA0kwqBBthPSxi9XWRY5h920Kzu6fY7clps5neCi_K-scyiZazztYTJUdtAQ5yQac1C3vZp2mthsNC_SKp3mHO2qFEmTNKjP6wXqNRnyHYPLPusMafnsohKWfAjHXJ2et0VA0pUeDRp9SxSo1o6dDcBEafkhz5kK_PCtj0Z833IwhV5xMQ"
+    },
+    {
+      "id": "3",
+      "name": "露露",
+      "breed": "英短蓝猫",
+      "age": "6个月",
+      "gender": "母",
+      "location": "杭州市 西湖区",
+      "distance": "0.8km",
+      "status": "待领养",
+      "tags": ["已疫苗"],
+      "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBxjvegC6lbDgq_pGdITh8JQuiuR8PyyHWjoYWW7P1YFB0X7FZ0C92JavkifO79ijvRuM7Df1sJnm1TGgQJPAZz3fVRHfTmDVMZDfebosyfpqTs0X0Gv_7nqPdq-oLCw3y6zcS1T9nUm0fN3IOqH5-oJfEBclhEaeTKkf29hACVs_0y3NeXWKwkj0Ee5PDX-hBZR-pjrusKr17VBZWWeZm6eyVjvPUAtli3y1UZKnZABVmzUfXgMrgpjV_gZP_trJ1GiWf6M1HhHcYo"
+    },
+    {
+      "id": "4",
+      "name": "大黄",
+      "breed": "金毛",
+      "age": "3岁",
+      "gender": "公",
+      "location": "南京市 玄武区",
+      "distance": "5.1km",
+      "status": "待领养",
+      "tags": ["已疫苗", "已绝育"],
+      "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAwVtW6lWxyMwpLHw-n1RaiVcjDz9wN4zzpShBEmhFd8PLTUL2Ry1U8yvlbAzq4hZWRVD-3Oxw92_yYf7bh2MnQs_gQdTNdHZUmebiPoml47WcynOf7npyeCRQyf2T-GAUwW15XxCxpWrTQ4CD7hVq1OFZj6PqpaXWk2kBU94vF3BzYFJAFDU1EY75y2o_55DebC12BAJk-_UAMTmjQe3q_UpU50zmu75GJctTOZk9QqEJTJKjKY1oO4-5VXPfBmpeXAME336CjbmrT"
+    },
+    {
+      "id": "5",
+      "name": "橘子",
+      "breed": "中华田园猫",
+      "age": "1岁",
+      "gender": "母",
+      "location": "北京市 朝阳区",
+      "distance": "1.2km",
+      "status": "待领养",
+      "tags": ["已疫苗"],
+      "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCYLci0btVvMMG4xhgg_6j0_ChC38pa9PrLyO_qP6FpS4d8_5PVnp3-Mflm8d431wP-xCSKIbZzH388Aqype5_4eqXOtyY0CEFVP3S-BkD-xQeOG9mRq8zNbfBpCrRMKJFrCI36ja_VAKwqbz3bFlnNhzCMYDhYcBbsH2Cw3VcRkTEovyV4u4xNyXEMNSUFeRDXQtpNiCBgiOJgB51BYHLv1Ek1q5vMP2RsL6JFwVPiPXyOUcXkyUmlorRu2Q6DoFJx910OP-kGTzZ1"
+    }
+  ]
+}

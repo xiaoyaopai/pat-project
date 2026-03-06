@@ -1,0 +1,28 @@
+{
+  "messages": [
+    {
+      "id": "1",
+      "sender": "系统通知",
+      "content": "您的领养申请已通过初审，请在24小时内联系管理员。",
+      "time": "刚刚",
+      "unread": true,
+      "type": "system"
+    },
+    {
+      "id": "2",
+      "sender": "救助站志愿者 - 李华",
+      "content": "太好了，小橘猫现在非常健康，可以随时预约周末见面。😊",
+      "time": "14:20",
+      "unread": false,
+      "avatar": "https://lh3.googleusercontent.com/aida-public/AB6AXuA8Nk9LCAwsF1u-LIV632kKQ2BCSgljx1Rn6mCLcTsE2vnY7F6X2mt3FGqeXaegEEZnfVtJIVuS7mShX9JAruVGC4QAmkueSS4QH9l1TfDKe1L9PoOL23QP5IphP4DVtICyL_cg2pzEqPt9QiC2ofeIOd3Fsyu5zdEzFbQJtBJ6vhcTCKMY61wJ7gy5BNkoqhPNSvDZgPRamwOL5RvJbnF8-V9u-ZFwHErIHWau8jNiV7PZOA1S2i92Oz6AL_6SLmRr1UsNI6Dr1Xnc"
+    },
+    {
+      "id": "3",
+      "sender": "爱心宠主 - 王小明",
+      "content": "请问您家里的环境适合养中型犬吗？家里是否有围栏？",
+      "time": "昨天",
+      "unread": false,
+      "avatar": "https://lh3.googleusercontent.com/aida-public/AB6AXuCpkQXP_W6lofvkcHHg-NUjl8XKZ1Zw5nWjMYoX-WlG3z7T_xyF7dHjysvAdPDS84g9qmR0Ud42C_j9sLHDJYBHcmroAIs0hfe8sliZeuiQbqeKwN3mQOkGqHfDr6IOPV7VX01jPA6XB3O16G3pXuhkkXXj5p0Cega169fOQ7twgaNg5eqW2zQj0zktmYLX7xZNj2VtZx9db_gaZIQXrMqhdmZhWsETEaruyCtsL8lZBynyV_2_IonJbKA6atwh1omBWyxQX-cPuKDs"
+    }
+  ]
+}
