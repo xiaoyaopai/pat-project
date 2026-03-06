@@ -1,10 +1,11 @@
 import { Router } from 'express';
-import { supabase, DEMO_USER_ID } from '../lib/supabase';
+import { getSupabase, DEMO_USER_ID } from '../lib/supabase.js';
 
 const router = Router();
 
 router.post('/', async (req, res) => {
   try {
+    const supabase = getSupabase();
     const { type, content, contact } = req.body;
     const { data, error } = await supabase
       .from('feedback')

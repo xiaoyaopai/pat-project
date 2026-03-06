@@ -1,10 +1,11 @@
 import { Router } from 'express';
-import { supabase, DEMO_USER_ID } from '../lib/supabase';
+import { getSupabase, DEMO_USER_ID } from '../lib/supabase.js';
 
 const router = Router();
 
 router.get('/', async (_req, res) => {
   try {
+    const supabase = getSupabase();
     const { data, error } = await supabase
       .from('applications')
       .select('*, pets(name, breed, age, gender, status, image)')
@@ -36,6 +37,7 @@ router.get('/', async (_req, res) => {
 
 router.post('/', async (req, res) => {
   try {
+    const supabase = getSupabase();
     const { petId, name, phone, city, housing, experience } = req.body;
     const { data, error } = await supabase
       .from('applications')

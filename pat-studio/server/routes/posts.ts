@@ -1,10 +1,11 @@
 import { Router } from 'express';
-import { supabase, DEMO_USER_ID } from '../lib/supabase';
+import { getSupabase, DEMO_USER_ID } from '../lib/supabase.js';
 
 const router = Router();
 
 router.get('/', async (_req, res) => {
   try {
+    const supabase = getSupabase();
     const { data: posts, error } = await supabase
       .from('posts')
       .select('*, users!posts_user_id_fkey(name, avatar)')
@@ -42,6 +43,7 @@ router.get('/', async (_req, res) => {
 
 router.post('/', async (req, res) => {
   try {
+    const supabase = getSupabase();
     const { content, location, images } = req.body;
     const { data: post, error } = await supabase
       .from('posts')
@@ -67,6 +69,7 @@ router.post('/', async (req, res) => {
 
 router.post('/:id/like', async (req, res) => {
   try {
+    const supabase = getSupabase();
     const postId = req.params.id;
     const { data: existing } = await supabase
       .from('post_likes')

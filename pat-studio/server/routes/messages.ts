@@ -1,10 +1,11 @@
 import { Router } from 'express';
-import { supabase, DEMO_USER_ID } from '../lib/supabase';
+import { getSupabase, DEMO_USER_ID } from '../lib/supabase.js';
 
 const router = Router();
 
 router.get('/', async (_req, res) => {
   try {
+    const supabase = getSupabase();
     const { data, error } = await supabase
       .from('messages')
       .select('*, sender:users!messages_sender_id_fkey(name, avatar)')
@@ -33,6 +34,7 @@ router.get('/', async (_req, res) => {
 
 router.put('/:id/read', async (req, res) => {
   try {
+    const supabase = getSupabase();
     const { error } = await supabase
       .from('messages')
       .update({ read: true })

@@ -1,10 +1,12 @@
-import { createClient } from '@supabase/supabase-js';
-import dotenv from 'dotenv';
+import { createClient, SupabaseClient } from '@supabase/supabase-js';
 
-dotenv.config();
+let _supabase: SupabaseClient | null = null;
 
-const supabaseUrl = process.env.SUPABASE_URL!;
-const supabaseKey = process.env.SUPABASE_ANON_KEY!;
+export function getSupabase(): SupabaseClient {
+  if (!_supabase) {
+    _supabase = createClient(process.env.SUPABASE_URL!, process.env.SUPABASE_ANON_KEY!);
+  }
+  return _supabase;
+}
 
-export const supabase = createClient(supabaseUrl, supabaseKey);
-export const DEMO_USER_ID = process.env.DEMO_USER_ID || '00000000-0000-0000-0000-000000000001';
+export const DEMO_USER_ID = '00000000-0000-0000-0000-000000000001';
